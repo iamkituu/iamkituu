@@ -1,1 +1,1 @@
-satori series
+simplicity by design.
